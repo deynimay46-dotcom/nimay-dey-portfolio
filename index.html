@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimay Chandra Dey | Executive Portfolio & Governance Profile</title>
+    <style>
+        :root {
+            --navy-dark: #0f172a;
+            --navy-mid: #1e3a8a;
+            --slate-bg: #f8fafc;
+            --slate-text: #1e293b;
+            --slate-muted: #475569;
+            --gold: #f59e0b;
+            --gold-light: #fef3c7;
+            --saffron: #ff9933;
+            --india-green: #138808;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--slate-bg);
+            color: var(--slate-text);
+            line-height: 1.6;
+        }
+        .tricolor-bar {
+            height: 4px;
+            width: 100%;
+            background: linear-gradient(90deg, var(--saffron) 0%, var(--saffron) 33.33%, #ffffff 33.33%, #ffffff 66.66%, var(--india-green) 66.66%, var(--india-green) 100%);
+            position: fixed;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            background: rgba(15, 23, 42, 0.96);
+            color: #fff;
+            position: sticky;
+            top: 4px;
+            z-index: 90;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+        .nav-inner {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0.75rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .monogram {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--gold);
+            color: var(--navy-dark);
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+        .brand-title { font-weight: 700; font-size: 0.95rem; letter-spacing: 0.5px; }
+        .brand-sub { font-size: 0.75rem; color: #fbbf24; }
+        .nav-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .nav-links a:hover { color: #fbbf24; }
+        .btn-print {
+            background: var(--gold);
+            color: var(--navy-dark);
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+        .btn-print:hover { background: #fbbf24; }
+
+        header {
+            position: relative;
+            background: linear-gradient(135deg, #090d16 0%, #172554 60%, #0f172a 100%);
+            color: #fff;
+            padding: 3.5rem 1.5rem 5rem;
+            overflow: hidden;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('banner.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.25;
+            pointer-events: none;
+        }
+        .hero-container {
+            position: relative;
+            max-width: 1140px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+        .photo-wrap { text-align: center; }
+        .photo-frame {
+            display: inline-block;
+            padding: 6px;
+            border-radius: 16px;
+            background: linear-gradient(180deg, #fbbf24, #b45309);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+        }
+        .photo-frame img {
+            width: 220px;
+            height: 265px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+            background: #1e293b;
+        }
+        .tenure-pill {
+            display: inline-block;
+            margin-top: 0.85rem;
+            background: rgba(30, 41, 59, 0.9);
+            border: 1px solid rgba(245, 158, 11, 0.5);
+            color: #fcd34d;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+        }
+        .tagline {
+            color: #fbbf24;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+        header h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 2.6rem;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.35rem;
+        }
+        header h2 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #bfdbfe;
+            margin-bottom: 1.25rem;
+        }
+        .hero-desc {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            max-width: 720px;
+            margin-bottom: 1.75rem;
+        }
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 1.75rem;
+        }
+        .pillar-box {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            padding: 0.75rem;
+        }
+        .pillar-box strong {
+            display: block;
+            font-size: 0.82rem;
+            color: #fbbf24;
+            margin-bottom: 0.15rem;
+        }
+        .pillar-box span {
+            font-size: 0.75rem;
+            color: #e2e8f0;
+        }
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .contact-chip {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid #334155;
+            color: #f1f5f9;
+            padding: 0.45rem 0.85rem;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            text-decoration: none;
+        }
+        .contact-chip b { color: #fbbf24; }
+
+        main {
+            max-width: 1140px;
+            margin: -2.5rem auto 4rem;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+        }
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.85rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .section-kicker {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #1d4ed8;
+            display: block;
+        }
+        .section-title {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.55rem;
+            color: var(--navy-dark);
+        }
+        .status-badge {
+            background: #ecfdf5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.3rem 0.75rem;
+            border-radius: 999px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.75rem;
+        }
+        .kpi-card {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-left: 4px solid #1e3a8a;
+            border-radius: 10px;
+            padding: 1.1rem;
+        }
+        .kpi-card.gold { border-left-color: #d97706; }
+        .kpi-card.green { border-left-color: #15803d; }
+        .kpi-label { font-size: 0.75rem; color: var(--slate-muted); font-weight: 600; text-transform: uppercase; }
+        .kpi-value { font-size: 1.65rem; font-weight: 800; color: var(--navy-dark); margin: 0.2rem 0; }
+        .kpi-sub { font-size: 0.78rem; color: var(--slate-muted); }
+
+        .split-box {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 1.25rem;
+        }
+        .split-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        .progress-track {
+            height: 16px;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            background: #e2e8f0;
+            margin-bottom: 0.65rem;
+        }
+        .bar-iaf { width: 54%; background: #1e3a8a; }
+        .bar-census { width: 46%; background: #d97706; }
+        .split-legend {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.8rem;
+            color: var(--slate-muted);
+        }
+        .dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+        .motto-banner {
+            margin-top: 1.25rem;
+            text-align: center;
+            font-family: Georgia, "Times New Roman", serif;
+            font-style: italic;
+            font-size: 1.05rem;
+            color: #1e3a8a;
+            background: #eff6ff;
+            padding: 0.85rem;
+            border-radius: 8px;
+            border: 1px solid #dbeafe;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        .summary-text p {
+            margin-bottom: 0.95rem;
+            font-size: 0.94rem;
+            color: #334155;
+        }
+        .comp-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.6rem;
+        }
+        .comp-item {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            padding: 0.55rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .comp-item span { color: #d97706; margin-right: 5px; }
+
+        .role-block {
+            border-left: 3px solid #1e3a8a;
+            padding-left: 1.25rem;
+            margin-bottom: 2rem;
+        }
+        .role-block:last-child { margin-bottom: 0; }
+        .role-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .role-title { font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); }
+        .role-org { font-size: 0.88rem; font-weight: 600; color: #1d4ed8; }
+        .role-badge {
+            background: #1e3a8a;
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.25rem 0.75rem;
+            border-radius: 6px;
+        }
+        .domain-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .domain-card {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        .domain-card h4 {
+            font-size: 0.88rem;
+            color: #0f172a;
+            margin-bottom: 0.45rem;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 0.3rem;
+        }
+        .domain-card ul, .iaf-list {
+            padding-left: 1.1rem;
+            font-size: 0.83rem;
+            color: #334155;
+        }
+        .domain-card li, .iaf-list li { margin-bottom: 0.3rem; }
+
+        .board-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+        }
+        .board-card {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            border: 1px solid var(--border);
+            border-top: 3px solid #d97706;
+            border-radius: 10px;
+            padding: 1.1rem;
+        }
+        .board-card h4 { font-size: 0.92rem; color: var(--navy-dark); margin-bottom: 0.4rem; }
+        .board-card p { font-size: 0.82rem; color: var(--slate-muted); }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+        th {
+            background: #f1f5f9;
+            color: var(--navy-dark);
+            font-weight: 700;
+        }
+
+        footer {
+            background: var(--navy-dark);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.85rem;
+        }
+        footer strong { color: #fff; }
+
+        @media (max-width: 900px) {
+            .hero-container { grid-template-columns: 1fr; text-align: center; }
+            .pillars-grid, .kpi-grid, .board-grid { grid-template-columns: repeat(2, 1fr); }
+            .two-col, .domain-grid { grid-template-columns: 1fr; }
+            .contact-row { justify-content: center; }
+        }
+        @media (max-width: 540px) {
+            .pillars-grid, .kpi-grid, .board-grid, .comp-grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 2rem; }
+        }
+        @media print {
+            .no-print { display: none !important; }
+            header { padding: 2rem 1rem; }
+            main { margin-top: 0; }
+            .card { box-shadow: none; break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="tricolor-bar"></div>
+
+    <nav class="no-print">
+        <div class="nav-inner">
+            <div class="brand">
+                <div class="monogram">ND</div>
+                <div>
+                    <div class="brand-title">NIMAY CHANDRA DEY</div>
+                    <div class="brand-sub">Governance &bull; Administration &bull; Defence</div>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#dashboard">Dashboard</a>
+                <a href="#profile">Profile</a>
+                <a href="#experience">Experience</a>
+                <a href="#board">Board Advisory</a>
+                <a href="#education">Education</a>
+            </div>
+            <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero-bg"></div>
+        <div class="hero-container">
+            <div class="photo-wrap">
+                <div class="photo-frame">
+                    <img src="profile.jpg" alt="Nimay Chandra Dey">
+                </div>
+                <div class="tenure-pill">37+ Years of National Service</div>
+            </div>
+
+            <div>
+                <div class="tagline">Better Data &nbsp;|&nbsp; Informed Decisions &nbsp;|&nbsp; Institutional Excellence</div>
+                <h1>NIMAY CHANDRA DEY</h1>
+                <h2>Former Assistant Director (Govt. of India) &nbsp;|&nbsp; Indian Air Force Veteran</h2>
+                <p class="hero-desc">
+                    Distinguished leader combining 20 years of Indian Air Force technical and squadron discipline with 17+ years of Central Government administration under the Ministry of Home Affairs (Directorate of Census Operations, West Bengal).
+                </p>
+
+                <div class="pillars-grid">
+                    <div class="pillar-box">
+                        <strong>Accurate Data</strong>
+                        <span>Census &amp; Statistics</span>
+                    </div>
+                    <div class="pillar-box">
+                        <strong>Governance</strong>
+                        <span>Public &amp; Corporate</span>
+                    </div>
+                    <div class="pillar-box">
+                        <strong>Air Force Rigor</strong>
+                        <span>Operations &amp; Stores</span>
+                    </div>
+                    <div class="pillar-box">
+                        <strong>Board Oversight</strong>
+                        <span>Risk &amp; Compliance</span>
+                    </div>
+                </div>
+
+                <div class="contact-row">
+                    <span class="contact-chip"><b>Location:</b> Kolkata, West Bengal, India</span>
+                    <a class="contact-chip" href="tel:+919583438341"><b>Mobile:</b> +91 9583438341</a>
+                    <a class="contact-chip" href="mailto:deynimay46@gmail.com"><b>Email:</b> deynimay46@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="dashboard" class="card">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Executive Overview</span>
+                    <h3 class="section-title">Career &amp; Leadership Dashboard</h3>
+                </div>
+                <span class="status-badge">Available for Board &amp; Independent Director Roles</span>
+            </div>
+
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-label">Total Service Tenure</div>
+                    <div class="kpi-value">37+ Years</div>
+                    <div class="kpi-sub">Defence &amp; Central Govt.</div>
+                </div>
+                <div class="kpi-card gold">
+                    <div class="kpi-label">Indian Air Force</div>
+                    <div class="kpi-value">20 Years</div>
+                    <div class="kpi-sub">Mechanical Technical Trade</div>
+                </div>
+                <div class="kpi-card green">
+                    <div class="kpi-label">Census Operations (MHA)</div>
+                    <div class="kpi-value">17+ Years</div>
+                    <div class="kpi-sub">Retired as Assistant Director</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Operational Scale</div>
+                    <div class="kpi-value">State-Wide</div>
+                    <div class="kpi-sub">West Bengal Field &amp; District Admin</div>
+                </div>
+            </div>
+
+            <div class="split-box">
+                <div class="split-header">
+                    <span>Career Timeline Distribution (37 Years)</span>
+                    <span>100% Public &amp; National Service</span>
+                </div>
+                <div class="progress-track">
+                    <div class="bar-iaf" title="Indian Air Force: 20 Years (54%)"></div>
+                    <div class="bar-census" title="Central Government Census Operations: 17 Years (46%)"></div>
+                </div>
+                <div class="split-legend">
+                    <span><i class="dot" style="background:#1e3a8a;"></i><strong>Indian Air Force:</strong> 20 Years (54%) — Technical &amp; Squadron Operations</span>
+                    <span><i class="dot" style="background:#d97706;"></i><strong>Directorate of Census Operations:</strong> 17+ Years (46%) — State-Level Administration</span>
+                </div>
+            </div>
+
+            <div class="motto-banner">
+                &ldquo;Discipline in Service. Integrity in Leadership. Commitment to Excellence.&rdquo;
+            </div>
+        </section>
+
+        <section id="profile" class="card">
+            <div class="two-col">
+                <div class="summary-text">
+                    <div class="section-head">
+                        <div>
+                            <span class="section-kicker">Executive Summary</span>
+                            <h3 class="section-title">Institutional Acumen</h3>
+                        </div>
+                    </div>
+                    <p>
+                        A seasoned administrator and veteran with over <strong>37 years of distinguished experience</strong> spanning the Indian Air Force and Central Government administration, uniting military discipline with public-sector governance.
+                    </p>
+                    <p>
+                        Served 20 years in the Indian Air Force in the Mechanical technical trade, followed by more than 17 years in the <strong>Directorate of Census Operations, West Bengal</strong> (Office of the Registrar General &amp; Census Commissioner, India, Ministry of Home Affairs), retiring as <strong>Assistant Director</strong>.
+                    </p>
+                    <p>
+                        Now seeking opportunities to contribute institutional knowledge, regulatory compliance, risk awareness, and evidence-based decision-making to <strong>corporate boards, public-sector undertakings, and institutions</strong>.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="section-head">
+                        <div>
+                            <span class="section-kicker">Domain Expertise</span>
+                            <h3 class="section-title">Core Competencies</h3>
+                        </div>
+                    </div>
+                    <div class="comp-grid">
+                        <div class="comp-item"><span>&#9632;</span>Leadership &amp; Strategic Management</div>
+                        <div class="comp-item"><span>&#9632;</span>Public Administration &amp; Governance</div>
+                        <div class="comp-item"><span>&#9632;</span>Organisational &amp; Resource Management</div>
+                        <div class="comp-item"><span>&#9632;</span>Technical Supervision &amp; Maintenance</div>
+                        <div class="comp-item"><span>&#9632;</span>Census &amp; Population Data Management</div>
+                        <div class="comp-item"><span>&#9632;</span>Field Operations &amp; Survey Admin</div>
+                        <div class="comp-item"><span>&#9632;</span>HR &amp; Manpower Management</div>
+                        <div class="comp-item"><span>&#9632;</span>Govt. Procurement &amp; Stores</div>
+                        <div class="comp-item"><span>&#9632;</span>Administrative &amp; Legal Coordination</div>
+                        <div class="comp-item"><span>&#9632;</span>Compliance &amp; Regulatory Admin</div>
+                        <div class="comp-item"><span>&#9632;</span>Planning, Monitoring &amp; Evaluation</div>
+                        <div class="comp-item"><span>&#9632;</span>Evidence-Based Decision-Making</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="card">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Service Record</span>
+                    <h3 class="section-title">Professional Experience</h3>
+                </div>
+            </div>
+
+            <div class="role-block">
+                <div class="role-top">
+                    <div>
+                        <div class="role-title">Assistant Director (Retired)</div>
+                        <div class="role-org">Office of the Registrar General &amp; Census Commissioner, India — Directorate of Census Operations, West Bengal (Ministry of Home Affairs)</div>
+                    </div>
+                    <span class="role-badge">17+ Years Service</span>
+                </div>
+                <p style="font-size:0.9rem; color:#475569; margin-top:0.4rem;">
+                    Served in the Central Government contributing to state-level Census administration, population data collection, field operations, manpower deployment, procurement, and institutional governance.
+                </p>
+
+                <div class="domain-grid">
+                    <div class="domain-card">
+                        <h4>A. Census Administration &amp; Field Operations</h4>
+                        <ul>
+                            <li>Supervised and coordinated state-level Census and survey activities.</li>
+                            <li>Planned, implemented, and monitored field data collection progress.</li>
+                            <li>Coordinated with district and field authorities for programme execution.</li>
+                        </ul>
+                    </div>
+                    <div class="domain-card">
+                        <h4>B. Human Resource &amp; Manpower Management</h4>
+                        <ul>
+                            <li>Handled manpower planning and recruitment-related activities.</li>
+                            <li>Coordinated field deployment, capacity building, and staff logistics.</li>
+                            <li>Supervised operational teams across interdepartmental channels.</li>
+                        </ul>
+                    </div>
+                    <div class="domain-card">
+                        <h4>C. Procurement &amp; Materials Management</h4>
+                        <ul>
+                            <li>Executed government procurement within prescribed GFR procedures.</li>
+                            <li>Managed stores administration, inventory availability, and distribution.</li>
+                            <li>Optimized utilization of public operational resources.</li>
+                        </ul>
+                    </div>
+                    <div class="domain-card">
+                        <h4>D. Admin, Legal, Compliance &amp; Data Governance</h4>
+                        <ul>
+                            <li>Handled establishment, departmental legal matters, and regulatory compliance.</li>
+                            <li>Managed population statistical datasets for evidence-based planning.</li>
+                            <li>Coordinated official correspondence and institutional processes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="role-block" style="border-left-color: #d97706;">
+                <div class="role-top">
+                    <div>
+                        <div class="role-title">Indian Air Force Veteran — Mechanical Technical Trade</div>
+                        <div class="role-org">Indian Air Force (Ministry of Defence, Government of India)</div>
+                    </div>
+                    <span class="role-badge" style="background:#b45309;">20 Years Service</span>
+                </div>
+                <ul class="iaf-list" style="margin-top:0.65rem;">
+                    <li><strong>Technical Supervision:</strong> Led technical supervision and maintenance coordination in the Mechanical trade with strict adherence to operational SOPs.</li>
+                    <li><strong>Squadron-Level Management:</strong> Managed personnel, technical equipment, and material logistics at the squadron level.</li>
+                    <li><strong>Operational Execution:</strong> Planned and monitored assigned technical activities within stringent timelines and operational constraints.</li>
+                    <li><strong>Military Leadership:</strong> Built high-accountability teams grounded in discipline, integrity, and service excellence.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="board" class="card">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Governance &amp; Advisory</span>
+                    <h3 class="section-title">Board-Level &amp; Independent Director Value Proposition</h3>
+                </div>
+            </div>
+            <div class="board-grid">
+                <div class="board-card">
+                    <h4>Institutional Governance</h4>
+                    <p>Administrative oversight, ethical leadership, accountability, and sustainable institutional development.</p>
+                </div>
+                <div class="board-card">
+                    <h4>Risk &amp; Internal Controls</h4>
+                    <p>Deep familiarity with regulatory compliance, statutory adherence, audit readiness, and procedural controls.</p>
+                </div>
+                <div class="board-card">
+                    <h4>Procurement &amp; Operations</h4>
+                    <p>Oversight of public/corporate procurement, stores management, capex discipline, and resource optimization.</p>
+                </div>
+                <div class="board-card">
+                    <h4>Data &amp; HR Strategy</h4>
+                    <p>Evidence-based strategic planning, performance monitoring, and large-scale manpower governance.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="card">
+            <div class="section-head">
+                <div>
+                    <span class="section-kicker">Credentials &amp; Training</span>
+                    <h3 class="section-title">Educational Qualifications &amp; Development</h3>
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution / Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>M.A. (Economics)</strong></td>
+                        <td>Annamalai University, Tamil Nadu &mdash; <em>Focus: Economics, Statistics, Banking &amp; Finance</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Diploma in Mechanical Engineering</strong></td>
+                        <td>Technical &amp; Engineering Qualification</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Junior Management Course</strong></td>
+                        <td>Professional Defence &amp; Administrative Management Training</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Government Skill Development Courses</strong></td>
+                        <td>Central Government Administrative, Census &amp; Operational Programmes</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p style="margin-top:1.5rem; font-size:0.84rem; color:#475569; border-top:1px solid #e2e8f0; padding-top:1rem;">
+                <strong>Declaration:</strong> I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief. &mdash; <em>Nimay Chandra Dey, Kolkata, West Bengal, India</em>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>NIMAY CHANDRA DEY</strong> &nbsp;|&nbsp; Former Assistant Director (Govt. of India) &nbsp;|&nbsp; Indian Air Force Veteran</p>
+        <p style="margin-top:0.35rem; font-size:0.78rem;">Kolkata, West Bengal, India &nbsp;&bull;&nbsp; Mobile: +91 9583438341 &nbsp;&bull;&nbsp; Email: deynimay46@gmail.com</p>
+    </footer>
+</body>
+</html>
